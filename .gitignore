@@ -1,0 +1,20 @@
+# Nexus Bloqueio MDM: local and private build assets
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.p8
+*.key
+**/key.properties
+**/local.properties
+.dev.vars*
+*.secret
+*.secrets
+secrets/
+**/secrets/
+**/build/
+**/.gradle/
