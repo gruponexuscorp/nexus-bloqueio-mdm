@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "baseline_date": "2026-12-14",
+  "repository": "gruponexuscorp/nexus-bloqueio-mdm",
+  "classification": "PRODUTO_NEXUS",
+  "scope_note": "Monitoramento corporativo, permissões, PIN e desprovisionamento",
+  "owner": null,
+  "release_approval": null,
+  "controls": [
+    {
+      "id": "NCL-01",
+      "title": "Escopo e responsáveis",
+      "criteria": "Inventário de superfícies e ambientes, responsável por produto, classificação de dados e operação.",
+      "status": "EVIDENCIA_PARCIAL",
+      "evidence": [
+        {
+          "kind": "DOCUMENTAL_PRELIMINAR",
+          "ref": "docs/compliance/NEXUS_COMPLIANCE_BASELINE.md",
+          "environment": "repository",
+          "date": "2026-12-14",
+          "reviewer": null
+        }
+      ],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-02",
+      "title": "Registro de atividades e fornecedores",
+      "criteria": "Mapa por finalidade, titulares, categorias, papéis, bases legais, retenção, destinos, fornecedores, transferências e risco.",
+      "status": "EVIDENCIA_PARCIAL",
+      "evidence": [
+        {
+          "kind": "DOCUMENTAL_PRELIMINAR",
+          "ref": "docs/compliance/NEXUS_COMPLIANCE_BASELINE.md",
+          "environment": "repository",
+          "date": "2026-12-14",
+          "reviewer": null
+        }
+      ],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-03",
+      "title": "Avisos de privacidade",
+      "criteria": "Aviso coerente com código, tráfego, permissões, dados de terceiros, canal e direitos.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-04",
+      "title": "Contratos e DPA",
+      "criteria": "Termos, responsabilidades, instruções e suboperadores; revisão jurídica e validação comercial.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-05",
+      "title": "Cookies, pixels e SDK",
+      "criteria": "Inventário observado e teste antes/depois de escolha; não aplicabilidade justificada.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-06",
+      "title": "Aceites e consentimento",
+      "criteria": "Separar ciência, contrato e consentimento; comprovar versão, finalidade, decisão, revogação e acesso.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-07",
+      "title": "Preços, renovação e cancelamento",
+      "criteria": "Oferta, preço total, renovação, cancelamento de assinatura e reembolso quando aplicável.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-08",
+      "title": "Direitos e retenção",
+      "criteria": "Fluxo de identidade, roteamento, prazos, acesso, correção e descarte compatível com obrigações.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-09",
+      "title": "Governança IA",
+      "criteria": "Inventário de modelos, dados, fornecedores, transferências, isolamento, revisão humana e teste ou N/A.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    },
+    {
+      "id": "NCL-10",
+      "title": "Segurança e auditoria",
+      "criteria": "Testes negativos de autorização, RLS/Storage quando aplicável, incidentes, restore, revisão jurídica e aprovação.",
+      "status": "PENDENTE",
+      "evidence": [],
+      "not_applicable_reason": null,
+      "reviewer": null,
+      "review_date": null
+    }
+  ]
+}
